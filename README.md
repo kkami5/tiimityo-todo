@@ -31,6 +31,6 @@ Kehitys ja testaus: Toteutettu tiimityönä GitHubissa omia haaroja (branch) kä
 ## Keskeiset JavaScript-tiedostot
 
 addTask.js – uusien tehtävien luonti ja lisääminen
-updateTask.js - tehtävien päivitys
+updateTask.js - tehtävien statuksen päivitys ja aika
 refreshTaskList.js – tehtävälistan päivitys ja tilamuutokset
 reports.js – Summary-raportin laskenta ja tulostaminen
